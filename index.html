@@ -4,7 +4,7 @@
 <meta name="theme-color" content="#11181a"><meta name="apple-mobile-web-app-capable" content="yes">
 <title>Анатомический атлас 3D</title>
 <link rel="stylesheet" href="style.css">
-<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
 </head><body>
 <header class="top">
 <div class="brand"><div class="brand-icon" aria-hidden="true">✳</div><div><h1>Анатомия <span>3D</span></h1><p>Учебный атлас человека</p></div></div>
@@ -86,10 +86,11 @@
 <dialog id="about-dialog">
 <div class="dialog-header"><h2>О модели</h2><button id="close-about" aria-label="Закрыть">✕</button></div>
 <p>Интерактивный учебный атлас. Модели представляют взрослого мужчину в анатомической позе.</p>
-<p>Геометрия: <a href="https://www.z-anatomy.com/" target="_blank" rel="noopener">Z-Anatomy</a> — The open source atlas of anatomy — CC BY-SA 4.0; <a href="https://lifesciencedb.jp/bp3d/" target="_blank" rel="noopener">BodyParts3D</a> — The Database Center for Life Science — CC BY-SA 2.1 Japan. GLB-экспорт: <a href="https://github.com/nqwrc/3d-anatomy" target="_blank" rel="noopener">nqwrc/3d-anatomy</a>. <a href="models/License.txt">Полная лицензия</a>.</p>
+<p>Геометрия: <a href="https://www.z-anatomy.com/" target="_blank" rel="noopener">Z-Anatomy</a> — The open source atlas of anatomy — CC BY-SA 4.0; <a href="https://lifesciencedb.jp/bp3d/" target="_blank" rel="noopener">BodyParts3D</a> — The Database Center for Life Science — CC BY-SA 2.1 Japan. GLB-экспорт: <a href="https://github.com/nqwrc/3d-anatomy" target="_blank" rel="noopener">nqwrc/3d-anatomy</a>. <a href="License.txt">Полная лицензия</a>.</p>
 <p>Вкладка «По материалу» включает учебные структуры и костные ориентиры. Точки видны сквозь модель. Цветные участки на тазовой, плечевой и бедренной костях, лопатке и мышцах показывают примерные границы. Капсульный жир колена показан схематично. Учебная разметка не предназначена для клинических измерений.</p>
 <p>Названия структур отображаются на русском языке. Фасции, связки, сумки и влагалища можно включить независимо от мышц. Разделение мышц на слои — учебная категория, не универсальная глубина для всей мышцы.</p>
 <p>Если WebGL недоступен, используется уточнённая облегчённая модель с программной отрисовкой: мелкие или существенно искажённые сетки восстановлены из полного оригинала. Для очень слабых устройств можно открыть <a href="?quality=lite">предельно лёгкую версию</a>, для детальной проверки — <a href="?quality=full">полную версию</a>. Прозрачность в программной отрисовке отображается точечным растром. Упрощённые GLB — производные под CC BY-SA 4.0.</p><p>Для изучения, не для диагностики.</p>
 </dialog>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=3flat"></script>
 </body></html>
+

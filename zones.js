@@ -1,4 +1,4 @@
-import * as T from './vendor/three.module.js';
+import * as T from './three.module.js';
 // Approximate teaching masks in millimetres in the shared atlas frame.
 // These are not clinical segmentations. Mirror the sagittal coordinate only.
 const neck='Sternocleidomastoid muscle';
@@ -77,3 +77,4 @@ const pelvicMasks={
  'Вертлужная впадина':['Cartilage',(x,y,z)=>y<899&&x>40]
 };
 export const hasMask=name=>masks.has(name)||Object.hasOwn(pelvicMasks,name);
+

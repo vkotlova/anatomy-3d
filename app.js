@@ -1,9 +1,9 @@
 import {pelvis,hipParts,sets,pages,entries,forPage} from './curriculum.js';
-import {zones,patch,knee,hasMask} from './zones.js';
+import {zones,patch,knee,hasMask} from './zones.js?v=3flat';
 import * as THREE from 'three';
-import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
-import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
-import {DRACOLoader} from 'three/addons/loaders/DRACOLoader.js';
+import {OrbitControls} from './OrbitControls.js';
+import {GLTFLoader} from './GLTFLoader.js';
+import {DRACOLoader} from './DRACOLoader.js';
 import {ruName,landmarks,armLandmarks} from './names.js';
 import {sheetBases,parentGroups,referenceMuscles,materialParts} from './reference.js';
 import {SoftwareRenderer} from './software.js';
@@ -17,7 +17,7 @@ let needsFrame=true;
 const caches={},pending={},hidden=new Set(),hiddenMeshes=new Set();
 let metadata={},localLandmarks=[],metadataRequest=null;
 function loadMetadata(){
- if(!metadataRequest)metadataRequest=Promise.all(['anatomy-metadata','landmarks'].map(async n=>{const r=await fetch('./models/'+n+'.json');if(!r.ok)throw Error(n);return r.json()})).then(([m,l])=>{metadata=m;localLandmarks=l}).catch(e=>{metadataRequest=null;throw e});
+ if(!metadataRequest)metadataRequest=Promise.all(['anatomy-metadata','landmarks'].map(async n=>{const r=await fetch('./'+n+'.json');if(!r.ok)throw Error(n);return r.json()})).then(([m,l])=>{metadata=m;localLandmarks=l}).catch(e=>{metadataRequest=null;throw e});
  return metadataRequest;
 }
 const activeModes=()=>mode==='combined'?['skeletal','muscular']:[mode];
@@ -45,7 +45,7 @@ const redPalette=[0x9a3e34,0xa84b3e,0x953c30,0xb25847,0x8c332b,0x9d4940,0xb14f3d
 const rend=()=>renderer.render(scene,camera);
 let moved=false;control.addEventListener('change',()=>{rend();if(moved&&view!=='free'){view='free';updateView();}});
 control.addEventListener('start',()=>{moved=true});control.addEventListener('end',()=>{moved=false});
-const draco=new DRACOLoader().setDecoderPath('./vendor/draco/').setWorkerLimit(2);
+const draco=new DRACOLoader().setDecoderPath('./').setWorkerLimit(2);
 const loader=new GLTFLoader().setDRACOLoader(draco);
 const markerGroup=new THREE.Group();scene.add(markerGroup);
 const markerMaterial=new THREE.MeshBasicMaterial({color:0xb6f28e,depthTest:false,depthWrite:false});
@@ -71,7 +71,7 @@ async function load(m){
 async function loadModel(m){
  const quality=new URLSearchParams(globalThis.location?.search||'').get('quality');
  const suffix=quality==='lite'?'-lite':quality==='study'||(software&&quality!=='full')?'-study':'';
- const gltf=await loader.loadAsync('./models/'+m+suffix+'.glb',p=>{const progress=loading.querySelector('span');if(p.total&&progress)progress.textContent='Загрузка модели: '+Math.round(p.loaded/p.total*100)+'%';});
+ const gltf=await loader.loadAsync('./'+m+suffix+'.glb',p=>{const progress=loading.querySelector('span');if(p.total&&progress)progress.textContent='Загрузка модели: '+Math.round(p.loaded/p.total*100)+'%';});
  const root=gltf.scene;root.updateMatrixWorld(true);
  let nodes=[];root.traverse(o=>{if(o.userData?.za_name)nodes.push(o)});
  // Preserve each object's world transform, so hiding a parent does not hide a different structure.
@@ -350,3 +350,4 @@ resize();
 function getViewState(){return {position:camera.position.toArray(),quaternion:camera.quaternion.toArray(),target:control.target.toArray(),fov:camera.fov,near:camera.near,far:camera.far,view,region,side:bodySide}}
 export const ready=switchMode('skeletal');
 export {items,visibleItems,frame,select,clearSelection,changeRegion,switchMode,updateVisual,referenceGroups,renderList,getViewState};
+
