@@ -16,6 +16,7 @@ export class SoftwareRenderer{
   const im=this.ctx.createImageData(w,h),pixels=im.data,zbuf=new Float32Array(w*h);zbuf.fill(Infinity);
   scene.updateMatrixWorld(true);camera.updateMatrixWorld(true);this.pv.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse);
   const items=[];scene.traverseVisible(o=>{if(o.isMesh&&o.geometry.attributes.position)items.push(o);});
+  items.sort((a,b)=>a.renderOrder-b.renderOrder);
   for(const mesh of items){
    const geom=mesh.geometry,pos=geom.attributes.position,ns=geom.attributes.normal,idx=geom.index?.array,mat=Array.isArray(mesh.material)?mesh.material[0]:mesh.material;
    const hex=mat.color?.getHex()??0xdddddd,cr=hex>>16&255,cg=hex>>8&255,cb=hex&255;
@@ -29,7 +30,8 @@ export class SoftwareRenderer{
     if(ns){const nx=ns.getX(i),ny=ns.getY(i),nz=ns.getZ(i);let a=no[0]*nx+no[3]*ny+no[6]*nz,b=no[1]*nx+no[4]*ny+no[7]*nz,d=no[2]*nx+no[5]*ny+no[8]*nz;const length=Math.hypot(a,b,d)||1;brightness[i]=.67+.34*Math.max(0,(a*.30+b*.8+d*.5)/length)+.08*Math.max(0,(-a*.4+d*-.65)/length);}
     else brightness[i]=.85;
    }
-   const len=idx?idx.length:pos.count;
+   const len=idx?idx.length:pos.count,alpha=mat.opacity??1;
+   const dither=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5],phase=mesh.userData.anatomy?.system==='muscular'?8:0;
    for(let j=0;j<len;j+=3){
     const a=idx?idx[j]:j,b=idx?idx[j+1]:j+1,d=idx?idx[j+2]:j+2;
     const ax=xp[a],ay=yp[a],bx=xp[b],by=yp[b],dx=xp[d],dy=yp[d],az=zp[a],bz=zp[b],dz=zp[d];
@@ -45,8 +47,8 @@ export class SoftwareRenderer{
      let i=y*w+xmin;
      for(let x=xmin;x<=xmax;x++,i++,u+=da,v+=db){
       const t=1-u-v;if(u<-.005||v<-.005||t<-.005)continue;
-      const z=az*u+bz*v+dz*t;if(z>=zbuf[i])continue;
-      zbuf[i]=z;const shade=ac*u+bc*v+dc*t;const p=i*4;
+      const z=az*u+bz*v+dz*t;if(z< -1||z>1||(mat.depthTest!==false&&z>=zbuf[i]+(mesh.userData.patch?0.0000003:0))||alpha<1&&(dither[(y%4)*4+(x%4)]+phase)%16>=alpha*16)continue;
+      if(mat.depthTest!==false||mat.depthWrite!==false)zbuf[i]=z;const shade=ac*u+bc*v+dc*t;const p=i*4;
       pixels[p]=cr*shade;pixels[p+1]=cg*shade;pixels[p+2]=cb*shade;pixels[p+3]=255;
      }
     }

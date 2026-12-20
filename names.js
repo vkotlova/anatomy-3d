@@ -75,8 +75,8 @@ Brachioradialis muscle|Плечелучевая мышца
 Coracobrachialis muscle|Клювовидно-плечевая мышца
 Anconeus muscle|Локтевая мышца
 Supinator|Супинатор
-Superficial head of pronator teres|Круглый пронатор — поверхностная головка
-Deep head of pronator teres|Круглый пронатор — глубокая головка
+Superficial head of pronator teres|Круглый пронатор — плечевая головка
+Deep head of pronator teres|Круглый пронатор — локтевая головка
 Pronator quadratus|Квадратный пронатор
 Flexor carpi radialis|Лучевой сгибатель запястья
 Palmaris longus muscle|Длинная ладонная мышца
@@ -103,7 +103,7 @@ Oblique head of adductor pollicis|Приводящая большой палец
 Transverse head of adductor pollicis|Приводящая большой палец кисти мышца — поперечная головка
 Opponens pollicis muscle|Мышца, противопоставляющая большой палец кисти
 Abductor digiti minimi of hand|Мышца, отводящая мизинец кисти
-Flexor digiti minimi of hand|Сгибатель мизинца кисти
+Flexor digiti minimi of hand|Короткий сгибатель мизинца кисти
 Opponens digiti minimi muscle of hand|Мышца, противопоставляющая мизинец кисти
 Lumbrical muscles of hand|Червеобразные мышцы кисти
 Palmar interossei muscles|Ладонные межкостные мышцы
@@ -132,7 +132,7 @@ External abdominal oblique muscle|Наружная косая мышца жив�
 Internal abdominal oblique muscle|Внутренняя косая мышца живота
 Rectus abdominis muscle|Прямая мышца живота
 Transversus abdominis muscle|Поперечная мышца живота
-Pyramidalis muscle|Пирамидальная мышца
+Pyramidalis muscle|Пирамидальная мышца живота
 Quadratus lumborum muscle|Квадратная мышца поясницы
 Diaphragm|Диафрагма
 External intercostal muscles|Наружные межрёберные мышцы
@@ -210,7 +210,7 @@ Medial head of flexor hallucis brevis|Короткий сгибатель бол
 Calcaneal tendon|Ахиллово (пяточное) сухожилие
 Abductor hallucis|Мышца, отводящая большой палец стопы
 Abductor digiti minimi of foot|Мышца, отводящая мизинец стопы
-Flexor digiti minimi of foot|Сгибатель мизинца стопы
+Flexor digiti minimi of foot|Короткий сгибатель мизинца стопы
 Opponens digiti minimi muscle of foot|Мышца, противопоставляющая мизинец стопы
 Oblique head of adductor hallucis|Приводящая мышца большого пальца стопы — косая головка
 Transverse head of adductor hallucis|Приводящая мышца большого пальца стопы — поперечная головка
@@ -236,8 +236,8 @@ Posterior belly of digastric muscle|Двубрюшная мышца — задн
 Mylohyoid muscle|Челюстно-подъязычная мышца
 Geniohyoid muscle|Подбородочно-подъязычная мышца
 Stylohyoid muscle|Шилоподъязычная мышца
-Frontalis muscle|Лобная мышца
-Occipitalis muscle|Затылочная мышца
+Frontalis muscle|Затылочно-лобная мышца — лобное брюшко
+Occipitalis muscle|Затылочно-лобная мышца — затылочное брюшко
 Epicranial aponeurosis|Сухожильный шлем
 Temporalis muscle|Височная мышца
 Temporoparietalis muscle|Височно-теменная мышца
@@ -283,6 +283,123 @@ Iliococcygeus muscle|Подвздошно-копчиковая мышца
 Pubococcygeus muscle|Лобково-копчиковая мышца
 Pubo-analis muscle|Лобково-анальная мышца
 External anal sphincter|Наружный сфинктер заднего прохода
+Fascia lata|Широкая фасция бедра
+Inguinal ligament|Паховая связка
+Plantar aponeurosis|Подошвенный апоневроз
+Palmar aponeurosis|Ладонный апоневроз
+Iliopsoas fascia|Подвздошно-поясничная фасция
+Transversalis fascia|Поперечная фасция
+Crural fascia|Фасция голени
+Brachial fascia|Фасция плеча
+Antebrachial fascia|Фасция предплечья
+Clavipectoral fascia|Ключично-грудная фасция
+Pectoral fascia|Грудная фасция
+Deltoid fascia|Дельтовидная фасция
+Masseteric fascia|Жевательная фасция
+Dorsal fascia of hand|Тыльная фасция кисти
+Superficial layer of temporal fascia|Поверхностная пластинка височной фасции
+Superficial investing cervical fascia|Поверхностная пластинка фасции шеи
+Anterior layer of thoracolumbar fascia|Передняя пластинка грудопоясничной фасции
+Middle layer of thoracolumbar fascia|Средняя пластинка грудопоясничной фасции
+Posterior layer of thoracolumbar fascia|Задняя пластинка грудопоясничной фасции
+Tendon of extensor digitorum longus|Сухожилие длинного разгибателя пальцев стопы
+Intermediate tendon of digastric muscle|Промежуточное сухожилие двубрюшной мышцы
+Tendon sheath of tibialis anterior|Влагалище сухожилия передней большеберцовой мышцы
+Medial patellar retinaculum|Медиальный удерживатель надколенника
+Lateral patellar retinaculum|Латеральный удерживатель надколенника
+Iliopectineal arch|Подвздошно-гребенчатая дуга
+Flexor retinaculum of wrist|Удерживатель сгибателей кисти
+Extensor retinaculum of wrist|Удерживатель разгибателей кисти
+Flexor retinaculum of ankle|Удерживатель сгибателей стопы
+Superior extensor retinaculum of ankle|Верхний удерживатель разгибателей стопы
+Inferior extensor retinaculum of ankle|Нижний удерживатель разгибателей стопы
+Superior fibular retinaculum|Верхний удерживатель малоберцовых мышц
+Inferior fibular retinaculum|Нижний удерживатель малоберцовых мышц
+(Iliopectineal bursa)|Подвздошно-гребенчатая сумка
+(Opponens digiti minimi muscle of foot)|Мышца, противопоставляющая мизинец стопы (вариант)
+Anserine bursa|Сумка гусиной лапки
+Anterior intermuscular septum of leg|Передняя межмышечная перегородка голени
+Ary-epiglottic part of oblique arytenoid muscle|Черпалонадгортанная часть косой черпаловидной мышцы
+Bicipitoradial bursa|Двуглаво-лучевая сумка
+Bursa of piriformis muscle|Сумка грушевидной мышцы
+Common flexor tendon sheath|Общее синовиальное влагалище сухожилий сгибателей
+Common tendinous ring|Общее сухожильное кольцо
+Common tendon sheath of fibularis muscles|Общее влагалище сухожилий малоберцовых мышц
+Coracobrachial bursa|Клювовидно-плечевая сумка
+Cruciform part of fibrous sheath of digit of hand|Крестообразная часть фиброзного влагалища пальца кисти
+Deep infrapatellar bursa|Глубокая поднадколенниковая сумка
+Diaphragmatic fascia|Диафрагмальная фасция
+Dorsal parts of lateral intertransversarii lumborum muscles|Дорсальные части латеральных межпоперечных мышц поясницы
+External part of thyro-arytenoid muscle|Наружная часть щиточерпаловидной мышцы
+Inferior pharyngeal constrictor|Нижний констриктор глотки
+Inferior subtendinous bursa of biceps femoris muscle|Нижняя подсухожильная сумка двуглавой мышцы бедра
+Inferior tarsus|Нижняя пластинка века
+Intermuscular gluteal bursae|Межмышечные ягодичные сумки
+Investing abdominal fascia|Покровная фасция живота
+Lateral crico-arytenoid muscle|Латеральная перстнечерпаловидная мышца
+Lateral femoral intermuscular septum|Латеральная межмышечная перегородка бедра
+Lateral intermuscular septum of arm|Латеральная межмышечная перегородка плеча
+Lateral subtendinous bursa of gastrocnemius muscle|Латеральная подсухожильная сумка икроножной мышцы
+Medial femoral intermuscular septum|Медиальная межмышечная перегородка бедра
+Medial intermuscular septum of arm|Медиальная межмышечная перегородка плеча
+Medial subtendinous bursa of gastrocnemius muscle|Медиальная подсухожильная сумка икроножной мышцы
+Middle pharyngeal constrictor|Средний констриктор глотки
+Oblique part of cricothyroid muscle|Косая часть перстнещитовидной мышцы
+Palatopharyngeus muscle|Нёбно-глоточная мышца
+Piriformis fascia|Фасция грушевидной мышцы
+Plantar tendon sheath of fibularis longus muscle|Подошвенное влагалище сухожилия длинной малоберцовой мышцы
+Popliteal fascia|Подколенная фасция
+Posterior crico-arytenoid muscle|Задняя перстнечерпаловидная мышца
+Posterior intermuscular septum of leg|Задняя межмышечная перегородка голени
+Sciatic bursa of gluteus maximus muscle|Седалищная сумка большой ягодичной мышцы
+Sciatic bursa of obturator internus|Седалищная сумка внутренней запирательной мышцы
+Semimembranosus bursa|Сумка полуперепончатой мышцы
+Straight part of cricothyroid muscle|Прямая часть перстнещитовидной мышцы
+Stylopharyngeus muscle|Шилоглоточная мышца
+Subacromial bursa|Подакромиальная сумка
+Subcutaneous acromial bursa|Подкожная акромиальная сумка
+Subcutaneous bursa of lateral malleolus|Подкожная сумка латеральной лодыжки
+Subcutaneous bursa of medial malleolus|Подкожная сумка медиальной лодыжки
+Subcutaneous bursa of tuberosity of tibia|Подкожная сумка бугристости большеберцовой кости
+Subcutaneous calcaneal bursa|Подкожная пяточная сумка
+Subcutaneous infrapatellar bursa|Подкожная поднадколенниковая сумка
+Subcutaneous prepatellar bursa|Подкожная преднадколенниковая сумка
+Subcutaneous trochanteric bursa|Подкожная вертельная сумка
+Subdeltoid bursa|Поддельтовидная сумка
+Subfacial prepatellar bursa|Подфасциальная преднадколенниковая сумка
+Subtendinous bursa of iliacus muscle|Подсухожильная сумка подвздошной мышцы
+Subtendinous bursa of infraspinatus muscle|Подсухожильная сумка подостной мышцы
+Subtendinous bursa of obturator internus|Подсухожильная сумка внутренней запирательной мышцы
+Subtendinous bursa of sartorius muscle|Подсухожильная сумка портняжной мышцы
+Subtendinous bursa of teres major muscle|Подсухожильная сумка большой круглой мышцы
+Subtendinous bursa of tibialis anterior|Подсухожильная сумка передней большеберцовой мышцы
+Subtendinous bursa of trapezius muscle|Подсухожильная сумка трапециевидной мышцы
+Subtendinous bursa of triceps brachii muscle|Подсухожильная сумка трёхглавой мышцы плеча
+Subtendinous calcaneal bursa|Подсухожильная пяточная сумка
+Subtendinous prepatellar bursa|Подсухожильная преднадколенниковая сумка
+Superficial transverse metacarpal ligament|Поверхностная поперечная пястная связка
+Superficial transverse metatarsal ligament|Поверхностная поперечная плюсневая связка
+Superior bursa of biceps femoris muscle|Верхняя сумка двуглавой мышцы бедра
+Superior pharyngeal constrictor|Верхний констриктор глотки
+Superior tarsus|Верхняя пластинка века
+Suprapatellar bursa|Наднадколенниковая сумка
+Synovial sheaths of digits of hand|Синовиальные влагалища пальцев кисти
+Tendinous arch of levator ani|Сухожильная дуга мышцы, поднимающей задний проход
+Tendon sheath - abd. pollicis longus - ext. pollicis brevis|Влагалище сухожилий длинной отводящей мышцы и короткого разгибателя большого пальца кисти
+Tendon sheath of extensor digitorum and extensor indicis|Влагалище сухожилий разгибателя пальцев и разгибателя указательного пальца
+Tendon sheath of extensor digitorum longus|Влагалище сухожилия длинного разгибателя пальцев стопы
+Tendon sheath of extensors carpi radialis|Влагалище сухожилий лучевых разгибателей запястья
+Tendon sheath of flexor digitorum longus|Влагалище сухожилия длинного сгибателя пальцев стопы
+Tendon sheath of flexor hallucis longus|Влагалище сухожилия длинного сгибателя большого пальца стопы
+Tendon sheath of tibialis posterior muscle|Влагалище сухожилия задней большеберцовой мышцы
+Thyro-epiglottic part of thyro-arytenoid muscle|Щитонадгортанная часть щиточерпаловидной мышцы
+Transverse arytenoid muscle|Поперечная черпаловидная мышца
+Transverse intermuscular septum of leg|Поперечная межмышечная перегородка голени
+Trochanteric bursa of gluteus maximus muscle|Вертельная сумка большой ягодичной мышцы
+Trochanteric bursa of gluteus medius muscle|Вертельная сумка средней ягодичной мышцы
+Trochanteric bursa of gluteus minimus muscle|Вертельная сумка малой ягодичной мышцы
+Trochlea of superior oblique muscle|Блок верхней косой мышцы глаза
+Ventral parts of lateral intertransversarii lumborum muscles|Вентральные части латеральных межпоперечных мышц поясницы
 `;
 export const names = Object.fromEntries(source.trim().split('\n').map(l=>l.split('|')));
 const nums={first:1,second:2,third:3,fourth:4,fifth:5,sixth:6,seventh:7,eighth:8,ninth:9,tenth:10,eleventh:11,twelfth:12};

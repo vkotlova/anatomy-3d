@@ -4,7 +4,7 @@
 <meta name="theme-color" content="#11181a"><meta name="apple-mobile-web-app-capable" content="yes">
 <title>Анатомический атлас 3D</title>
 <link rel="stylesheet" href="style.css">
-<script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
 </head><body>
 <header class="top">
 <div class="brand"><div class="brand-icon" aria-hidden="true">✳</div><div><h1>Анатомия <span>3D</span></h1><p>Учебный атлас человека</p></div></div>
@@ -14,22 +14,31 @@
 <section class="toolbar" aria-label="Настройки модели">
 <div class="segmented" aria-label="Анатомическая система">
 <button id="bones" class="active" aria-pressed="true"><span>Кости</span></button>
-<button id="muscles" aria-pressed="false"><span>Мышцы</span></button>
+<button id="muscles" aria-pressed="false"><span>Мышцы</span></button><button id="combined" aria-pressed="false"><span>Вместе</span></button>
 </div>
 <nav class="regions" aria-label="Область тела">
 <button data-region="all" class="active">Всё тело</button><button data-region="head">Голова и шея</button><button data-region="torso">Торс</button><button data-region="arm">Руки</button><button data-region="leg">Ноги и таз</button>
 </nav>
 </section>
+<section class="study-controls" aria-label="Слои и стороны">
+<label>Сторона <select id="side-select"><option value="all">Обе</option><option value="left">Левая</option><option value="right">Правая</option></select></label>
+<div id="muscle-options" class="hidden">
+<label>Мышцы <select id="layer-select"><option value="all">Все слои</option><option value="surface">Поверхностные</option><option value="deep">Глубокие</option><option value="none">Скрыты</option></select></label>
+<label><input type="checkbox" id="tendons" checked> Сухожилия и апоневрозы</label>
+<label><input type="checkbox" id="connective"> Фасции, связки</label>
+<label><input type="checkbox" id="other-structures"> Сумки, влагалища и схема жирового тела</label>
+</div>
+<div id="opacity-options" class="hidden"><label>Кости <input id="bone-opacity" type="range" min="10" max="100" value="65" aria-label="Непрозрачность костей"></label><label>Мышцы <input id="muscle-opacity" type="range" min="10" max="100" value="100" aria-label="Непрозрачность мышц"></label></div>
+</section>
 <div class="workspace">
 <section class="viewer" id="viewer" aria-label="Интерактивная 3D-модель">
 <div id="canvas"></div>
-<div class="view-caption"><span class="live-dot"></span><span id="view-label">Всё тело · спереди</span></div>
 <div id="quiz-overlay" class="quiz-overlay hidden"></div>
 <div id="loading" class="loading"><div class="spinner"></div><strong>Загружаем 3D-модель…</strong><span>Первое открытие может занять несколько секунд</span></div>
 <div class="view-buttons">
 <button data-view="front" class="active" title="Спереди">Спереди</button>
 <button data-view="back" title="Сзади">Сзади</button>
-<button data-view="side" title="Сбоку">Сбоку</button>
+<button data-view="side" title="Слева">Слева</button><button data-view="right" title="Справа">Справа</button><button data-view="quarter" title="Три четверти">¾</button>
 </div>
 <div class="float-controls">
 <button id="zoomIn" title="Приблизить" aria-label="Приблизить">+</button>
@@ -42,7 +51,6 @@
 <section class="detail" aria-live="polite">
 <div class="detail-head"><div class="eyebrow"><span id="detail-kicker">ИЗУЧЕНИЕ</span></div><button id="clear" class="small hidden" aria-label="Снять выделение">✕</button></div>
 <h2 id="selected-title">Выбери структуру</h2>
-<p id="selected-latin" class="latin hidden"></p>
 <p id="selected-desc">Нажми на кость на модели или найди её в списке ниже.</p>
 <div id="actions" class="actions hidden">
 <button id="focus">Приблизить</button><button id="isolate">Изолировать</button><button id="hide">Скрыть</button>
@@ -58,6 +66,16 @@
 <div id="list-controls">
 <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Поиск по названию" aria-label="Поиск структур" autocomplete="off"></div>
 <div class="list-tabs"><button id="all-tab" class="active">3D-структуры</button><button id="ref-tab">По материалу</button></div>
+<select class="hidden" id="sheet" aria-label="Учебный рисунок">
+<option value="">Все учебные структуры</option>
+<option value="14">14 · Кости руки и плечевого пояса</option>
+<option value="52">52 · Мышцы руки сзади</option>
+<option value="24">24 · Голова, шея и торс спереди</option>
+<option value="29">29 · Шея и торс сзади</option>
+<option value="74">74 · Нога снаружи</option>
+<option value="75">75 · Нога изнутри</option>
+<option value="leg">Таз и нога · 1–29 и дополнения</option>
+</select>
 <div id="list-meta" class="list-meta"></div>
 <div id="list" class="list" role="list"></div>
 </div>
@@ -68,10 +86,10 @@
 <dialog id="about-dialog">
 <div class="dialog-header"><h2>О модели</h2><button id="close-about" aria-label="Закрыть">✕</button></div>
 <p>Интерактивный учебный атлас. Модели представляют взрослого мужчину в анатомической позе.</p>
-<p>Геометрия: <a href="https://www.z-anatomy.com/" target="_blank" rel="noopener">Z-Anatomy</a> — The open source atlas of anatomy — CC BY-SA 4.0; <a href="https://lifesciencedb.jp/bp3d/" target="_blank" rel="noopener">BodyParts3D</a> — The Database Center for Life Science — CC BY-SA 2.1 Japan. GLB-экспорт и латинская терминология: <a href="https://github.com/nqwrc/3d-anatomy" target="_blank" rel="noopener">nqwrc/3d-anatomy</a>. <a href="License.txt">Полная лицензия</a>.</p>
-<p>Вкладка «По материалу» включает костные ориентиры из твоих учебных листов. Некоторые ориентиры не выделены отдельной 3D-сеткой: в этом случае подсвечивается соответствующая кость, а в карточке поясняется, где расположен ориентир.</p>
-<p>Основные структуры переведены на русский язык; для остальных доступно исходное или латинское название, если оно имеется. В режиме «Мышцы» фасции и сумки скрыты по умолчанию для удобства изучения.</p>
-<p>Если WebGL недоступен, используется облегчённая версия тех же моделей с программной отрисовкой. Упрощённые GLB — производные под CC BY-SA 4.0.</p><p>Для изучения, не для диагностики.</p>
+<p>Геометрия: <a href="https://www.z-anatomy.com/" target="_blank" rel="noopener">Z-Anatomy</a> — The open source atlas of anatomy — CC BY-SA 4.0; <a href="https://lifesciencedb.jp/bp3d/" target="_blank" rel="noopener">BodyParts3D</a> — The Database Center for Life Science — CC BY-SA 2.1 Japan. GLB-экспорт: <a href="https://github.com/nqwrc/3d-anatomy" target="_blank" rel="noopener">nqwrc/3d-anatomy</a>. <a href="models/License.txt">Полная лицензия</a>.</p>
+<p>Вкладка «По материалу» включает учебные структуры и костные ориентиры. Точки видны сквозь модель. Цветные участки на тазовой, плечевой и бедренной костях, лопатке и мышцах показывают примерные границы. Капсульный жир колена показан схематично. Учебная разметка не предназначена для клинических измерений.</p>
+<p>Названия структур отображаются на русском языке. Фасции, связки, сумки и влагалища можно включить независимо от мышц. Разделение мышц на слои — учебная категория, не универсальная глубина для всей мышцы.</p>
+<p>Если WebGL недоступен, используется уточнённая облегчённая модель с программной отрисовкой: мелкие или существенно искажённые сетки восстановлены из полного оригинала. Для очень слабых устройств можно открыть <a href="?quality=lite">предельно лёгкую версию</a>, для детальной проверки — <a href="?quality=full">полную версию</a>. Прозрачность в программной отрисовке отображается точечным растром. Упрощённые GLB — производные под CC BY-SA 4.0.</p><p>Для изучения, не для диагностики.</p>
 </dialog>
 <script type="module" src="app.js"></script>
 </body></html>

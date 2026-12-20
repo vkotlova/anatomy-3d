@@ -1,0 +1,235 @@
+﻿Лист;№;Название в каталоге;Другие названия и подсказки для поиска;Как показано;Комментарий;Основа в модели
+14;;Ключица;;3D;;Clavicle
+14;;Рукоятка грудины;рукоять грудины;3D;;Manubrium of sternum
+14;;Грудина;;Группа структур;;Body of sternum, Manubrium of sternum, Xiphoid process
+14;;Лопатка;;3D;;Scapula
+14;;Акромион;акромиальный отросток;Ориентир;Латеральное продолжение ости лопатки.;Scapula
+14;;Клювовидный отросток;;Ориентир;Передний выступ лопатки.;Scapula
+14;;Суставная впадина лопатки;суставная впадина;Ориентир;Латеральная суставная поверхность.;Scapula
+14;;Латеральный край лопатки;подмышечный край;Ориентир;Подмышечный край.;Scapula
+14;;Медиальный край лопатки;позвоночный край;Ориентир;Позвоночный край.;Scapula
+14;;Нижний угол лопатки;;Ориентир;Нижняя вершина лопатки.;Scapula
+14;;Ость лопатки;;Условная область;Гребень на задней поверхности лопатки. Границы приблизительные.;Scapula
+14;;Плечевая кость;;3D;;Humerus
+14;;Головка плечевой кости;;Ориентир;"Проксимальная суставная поверхность; не головочка у локтя.";Humerus
+14;;Большой бугор плечевой кости;;Ориентир;Латеральный проксимальный выступ.;Humerus
+14;;Малый бугор плечевой кости;;Ориентир;Передний проксимальный выступ.;Humerus
+14;;Прикрепление мышц спины к плечевой кости — широчайшая мышца спины;прикрепление мышц спины;Условная область;Дно межбугорковой борозды. Границы приблизительные.;Humerus
+14;;Прикрепление грудных мышц к плечевой кости — большая грудная мышца;прикрепление грудных мышц;Условная область;Латеральная губа межбугорковой борозды. Границы приблизительные.;Humerus
+14;;Дельтовидная бугристость;прикрепление дельтовидной мышцы;Ориентир;Латеральный участок прикрепления дельтовидной мышцы.;Humerus
+14;;Латеральный надмыщелок плечевой кости;боковой мыщелок;Ориентир;Латеральный выступ у локтя.;Humerus
+14;;Медиальный надмыщелок плечевой кости;средний мыщелок;Ориентир;Медиальный выступ у локтя.;Humerus
+14;;Головочка плечевой кости;головка мыщелка;Ориентир;Дистальная суставная поверхность для лучевой кости.;Humerus
+14;;Блок плечевой кости;;Ориентир;Дистальная суставная поверхность для локтевой кости.;Humerus
+14;;Локтевой отросток;;Ориентир;Задний проксимальный выступ локтевой кости.;Ulna
+14;;Венечный отросток локтевой кости;;Ориентир;Передний проксимальный выступ.;Ulna
+14;;Прикрепление трёхглавой мышцы плеча;;Ориентир;Ориентир прикрепления на локтевом отростке.;Ulna
+14;;Головка лучевой кости;;Ориентир;Верхний дисковидный конец.;Radius
+14;;Прикрепление двуглавой мышцы плеча;;Ориентир;Ориентир на бугристости лучевой кости.;Radius
+14;;Бугристость лучевой кости;;Ориентир;Участок прикрепления двуглавой мышцы плеча.;Radius
+14;;Лучевая кость;;3D;;Radius
+14;;Локтевая кость;;3D;;Ulna
+14;;Головка локтевой кости;;Ориентир;Дистальный округлый конец.;Ulna
+14;;Шиловидный отросток локтевой кости;;Ориентир;Дистальный выступ со стороны мизинца.;Ulna
+14;;Шиловидный отросток лучевой кости;;Ориентир;Дистальный выступ со стороны большого пальца.;Radius
+14;;Кости запястья;запястные кости;3D;Восемь небольших костей запястья.;Capitate bone, Hamate bone, Lunate bone, Pisiform bone, Scaphoid bone, Trapezium bone, Trapezoid bone, Triquetrum bone
+14;;Кости пясти;пястные кости;3D;Пять костей ладони.;Fifth metacarpal bone, First metacarpal bone, Fourth metacarpal bone, Second metacarpal bone, Third metacarpal bone
+14;;Проксимальные фаланги кисти;первые фаланги;Группа структур;;Proximal phalanx of fifth finger of hand, Proximal phalanx of first finger of hand, Proximal phalanx of fourth finger of hand, Proximal phalanx of second finger of hand, Proximal phalanx of third finger of hand
+14;;Средние фаланги кисти;вторые фаланги;Группа структур;;Middle phalanx of fifth finger of hand, Middle phalanx of fourth finger of hand, Middle phalanx of second finger of hand, Middle phalanx of third finger of hand
+14;;Дистальные фаланги кисти;терминальные, крайние фаланги;Группа структур;;Distal phalanx of fifth finger of hand, Distal phalanx of first finger of hand, Distal phalanx of fourth finger of hand, Distal phalanx of second finger of hand, Distal phalanx of third finger of hand
+24;;Затылочно-лобная мышца — лобное брюшко;лобная мышца;3D;;Frontalis muscle
+24;;Мышца гордецов;пирамидальная мышца носа;3D;;Procerus muscle
+24;;Круговая мышца глаза;;3D;;Orbital part of orbicularis oculi, Palpebral part of orbicularis oculi
+24;;Круговая мышца рта;;3D;;Orbicularis oris muscle
+24;;Височная мышца;;3D;;Temporalis muscle
+24;;Мышца, поднимающая верхнюю губу;верхняя квадратная мышца губы;3D;;Levator labii superioris
+24;;Малая скуловая мышца;скуловая головка верхней квадратной мышцы губы;3D;;Zygomaticus minor muscle
+24;;Большая скуловая мышца;скуловая мышца;3D;;Zygomaticus major muscle
+24;;Жевательная мышца;;3D;;Deep part of masseter, Superficial part of masseter
+24;;Щёчная мышца;щечная мышца;3D;;Bucinator
+24;;Мышца, опускающая угол рта;треугольная мышца;3D;;Depressor anguli oris
+24;;Нижняя челюсть;;3D;;Mandible
+24;;Двубрюшная мышца;;3D;;Anterior belly of digastric muscle, Posterior belly of digastric muscle
+24;;Подъязычная кость;;3D;;Hyoid bone
+24;;Хрящи гортани;кость гортани;Группа структур;Щитовидный и перстневидный хрящи. На рисунке область гортани подписана обобщённо.;Cricoid cartilage, Thyroid cartilage
+24;;Лопаточно-подъязычная мышца;;3D;;Omohyoid muscle
+24;;Грудино-ключично-сосцевидная мышца;;3D;;Sternocleidomastoid muscle
+24;;Грудинная головка грудино-ключично-сосцевидной мышцы;внутренняя головка грудино-ключично-сосцевидной мышцы;Условная область;Внутренняя головка на листе 24. Начинается на рукоятке грудины. Границы приблизительные.;Sternocleidomastoid muscle
+24;;Ключичная головка грудино-ключично-сосцевидной мышцы;наружная головка грудино-ключично-сосцевидной мышцы;Условная область;Наружная головка на листе 24. Начинается на ключице. Границы приблизительные.;Sternocleidomastoid muscle
+24;;Грудино-подъязычная мышца;;3D;;Sternohyoid muscle
+24;;Средняя лестничная мышца;;3D;;Scalenus medius muscle
+24;;Трапециевидная мышца;;3D;;Ascending part of trapezius muscle, Descending part of trapezius muscle, Transverse part of trapezius muscle
+24;;Ключица;;3D;;Clavicle
+24;;Акромион;акромиальный отросток;Ориентир;Латеральное продолжение ости лопатки.;Scapula
+24;;Дельтовидная мышца;;3D;;Acromial part of deltoid muscle, Clavicular part of deltoid muscle, Scapular spinal part of deltoid muscle
+24;;Большой бугор плечевой кости;;Ориентир;Латеральный проксимальный выступ.;Humerus
+24;;Двуглавая мышца плеча;бицепс;3D;;Long head of biceps brachii, Short head of biceps brachii
+24;;Клювовидно-плечевая мышца;клювовидно плечевая мышца;3D;;Coracobrachialis muscle
+24;;Трёхглавая мышца плеча;;3D;;Lateral head of triceps brachii, Long head of triceps brachii, Medial head of triceps brachii
+24;;Большая круглая мышца;;3D;;Teres major muscle
+24;;Большая грудная мышца;;3D;;(Abdominal part of pectoralis major muscle), Clavicular head of pectoralis major muscle, Sternocostal head of pectoralis major muscle
+24;;Большая грудная мышца — ключичная часть;ключичная часть большой грудной мышцы;3D;;Clavicular head of pectoralis major muscle
+24;;Большая грудная мышца — грудино-рёберная часть;грудинная часть большой грудной мышцы;3D;;Sternocostal head of pectoralis major muscle
+24;;Большая грудная мышца — брюшная часть;брюшная часть большой грудной мышцы;3D;;(Abdominal part of pectoralis major muscle)
+24;;Плечевая мышца;;3D;;Brachialis muscle
+24;;Широчайшая мышца спины;;3D;;Latissimus dorsi muscle
+24;;Грудина;;Группа структур;;Body of sternum, Manubrium of sternum, Xiphoid process
+24;;Передняя зубчатая мышца;;3D;;Serratus anterior muscle
+24;;Нижний край грудной клетки;;Группа структур;Показаны структуры вдоль нижней границы грудной клетки. Сам контур отдельно не выделен.;Eleventh rib, Twelfth rib, Xiphoid process, Costal cartilage of eighth rib, Costal cartilage of ninth rib, Costal cartilage of seventh rib, Costal cartilage of tenth rib
+24;;Мечевидный отросток;;3D;;Xiphoid process
+24;;Рёбра;;Группа структур;;Eighth rib, Eleventh rib, Twelfth rib, Ninth rib, Tenth rib, Fifth rib, First rib, Fourth rib, Second rib, Seventh rib, Sixth rib, Third rib
+24;;Межрёберные мышцы;;Группа структур;;External intercostal muscles, Innermost intercostal muscles, Internal intercostal muscles
+24;;Наружная косая мышца живота;внешняя косая мышца живота;3D;;External abdominal oblique muscle
+24;;Апоневроз наружной косой мышцы живота;апоневроз внешней косой мышцы;Условная область;Показана передняя часть поверхности наружной косой мышцы у прямой мышцы живота. Переход в апоневроз обозначен условно. Границы приблизительные.;External abdominal oblique muscle
+24;;Внутренняя косая мышца живота;;3D;;Internal abdominal oblique muscle
+24;;Прямая мышца живота;;3D;;Rectus abdominis muscle
+24;;Поперечные сухожильные перемычки прямой мышцы живота;поперечные сухожильные перегородки;Сухожильная часть;"Выделена экспортированная сухожильная часть прямой мышцы живота (включает перемычки; они не разделены по отдельности).";Rectus abdominis muscle
+24;;Белая линия живота;;3D;;Linea alba
+24;;Пирамидальная мышца живота;;3D;;Pyramidalis muscle
+24;29;Подвздошный гребень;;Условная область;Верхний край крыла. Границы приблизительные.;Hip bone
+24;;Паховая связка;;3D;;Inguinal ligament
+24;;Средняя ягодичная мышца;;3D;;Gluteus medius muscle
+24;;Напрягатель широкой фасции бедра;натягиватель широкой фасции;3D;;Tensor fasciae latae
+24;;Подвздошно-поясничная мышца;;3D;;Iliacus muscle, Psoas major
+24;;Гребенчатая мышца;;3D;;Pectineus muscle
+24;;Длинная приводящая мышца;;3D;;Adductor longus
+24;;Портняжная мышца;;3D;;Sartorius muscle
+24;;Прямая мышца бедра;;3D;;Rectus femoris muscle
+24;;Широкая фасция бедра;;3D;;Fascia lata
+29;;Сухожильный шлем;эпикраниальный апоневроз;3D;;Epicranial aponeurosis
+29;;Затылочно-лобная мышца — затылочное брюшко;затылочная мышца;3D;;Occipitalis muscle
+29;;Грудино-ключично-сосцевидная мышца;;3D;;Sternocleidomastoid muscle
+29;;Средняя лестничная мышца;;3D;;Scalenus medius muscle
+29;;Трапециевидная мышца;;3D;;Ascending part of trapezius muscle, Descending part of trapezius muscle, Transverse part of trapezius muscle
+29;;Сухожильная растяжка трапециевидной мышцы;сухожильная растяжка;Условная область;Показан срединный участок сухожильной части в нижней части шеи и вверху спины. Границы приблизительные.;Ascending part of trapezius muscle, Descending part of trapezius muscle, Transverse part of trapezius muscle
+29;;Сухожильная часть трапециевидной мышцы;;Сухожильная часть;Выделяется экспортированная сухожильная геометрия трёх частей, не только участок растяжки на учебном листе.;Ascending part of trapezius muscle, Descending part of trapezius muscle, Transverse part of trapezius muscle
+29;;Сухожильная часть дельтовидной мышцы;сухожилие дельтовидной мышцы;Сухожильная часть;Выделены все участки сухожильного материала трёх частей дельтовидной мышцы.;Acromial part of deltoid muscle, Clavicular part of deltoid muscle, Scapular spinal part of deltoid muscle
+29;;Акромион;акромиальный отросток;Ориентир;Латеральное продолжение ости лопатки.;Scapula
+29;;Ость лопатки;гребень лопатки;Условная область;Гребень на задней поверхности лопатки. Границы приблизительные.;Scapula
+29;;Дельтовидная мышца;;3D;;Acromial part of deltoid muscle, Clavicular part of deltoid muscle, Scapular spinal part of deltoid muscle
+29;;Трёхглавая мышца плеча;;3D;;Lateral head of triceps brachii, Long head of triceps brachii, Medial head of triceps brachii
+29;;Малая круглая мышца;;3D;;Teres minor muscle
+29;;Подостная мышца;;3D;;Infraspinatus muscle
+29;;Большая круглая мышца;;3D;;Teres major muscle
+29;;Медиальный край лопатки;позвоночный край лопатки;Ориентир;Позвоночный край.;Scapula
+29;;Большая ромбовидная мышца;;3D;;Rhomboid major muscle
+29;;Широчайшая мышца спины;;3D;;Latissimus dorsi muscle
+29;;Передняя зубчатая мышца;;3D;;Serratus anterior muscle
+29;;Межрёберные мышцы;;Группа структур;;External intercostal muscles, Innermost intercostal muscles, Internal intercostal muscles
+29;;Наружная косая мышца живота;внешняя косая мышца живота;3D;;External abdominal oblique muscle
+29;;Латеральная часть мышцы, выпрямляющей позвоночник;крестцово-остистая мышца, наружная часть;Группа структур;Подвздошно-рёберная мышца, поясничная и грудная части.;Iliocostalis lumborum muscle, Iliocostalis thoracis muscle
+29;;Медиальная часть мышцы, выпрямляющей позвоночник;крестцово-остистая мышца, внутренняя часть;Группа структур;В грудном отделе показана остистая мышца груди.;Spinalis thoracis muscle
+29;;Длиннейшая мышца груди;;3D;;Longissimus thoracis muscle
+29;;Грудопоясничная фасция;грудо-поясничная фасция;Группа структур;;Anterior layer of thoracolumbar fascia, Middle layer of thoracolumbar fascia, Posterior layer of thoracolumbar fascia
+29;29;Подвздошный гребень;;Условная область;Верхний край крыла. Границы приблизительные.;Hip bone
+29;1;Крестец;;3D;Кость в задней части таза.;Sacrum
+29;;Копчик;;3D;;Coccyx
+29;;Средняя ягодичная мышца;;3D;;Gluteus medius muscle
+29;;Большая ягодичная мышца;;3D;;Gluteus maximus muscle
+29;25;Большой вертел бедренной кости;;Условная область;Крупный латеральный выступ проксимального конца. Границы приблизительные.;Femur
+29;;Напрягатель широкой фасции бедра;натягиватель широкой фасции;3D;;Tensor fasciae latae
+29;;Широкая фасция бедра;;3D;;Fascia lata
+52;;Трапециевидная мышца;;3D;;Ascending part of trapezius muscle, Descending part of trapezius muscle, Transverse part of trapezius muscle
+52;;Ость лопатки;;Условная область;Гребень на задней поверхности лопатки. Границы приблизительные.;Scapula
+52;;Дельтовидная мышца;;3D;;Acromial part of deltoid muscle, Clavicular part of deltoid muscle, Scapular spinal part of deltoid muscle
+52;;Подостная мышца;;3D;;Infraspinatus muscle
+52;;Малая круглая мышца;;3D;;Teres minor muscle
+52;;Большая круглая мышца;;3D;;Teres major muscle
+52;;Трёхглавая мышца плеча;трицепс;3D;;Lateral head of triceps brachii, Long head of triceps brachii, Medial head of triceps brachii
+52;;Трёхглавая мышца плеча — длинная головка;длинная головка трёхглавой мышцы;3D;;Long head of triceps brachii
+52;;Трёхглавая мышца плеча — латеральная головка;наружная головка трёхглавой мышцы;3D;;Lateral head of triceps brachii
+52;;Трёхглавая мышца плеча — медиальная головка;внутренняя головка трёхглавой мышцы;3D;;Medial head of triceps brachii
+52;;Сухожильная часть трёхглавой мышцы плеча;;Сухожильная часть;Выделяется только экспортированная сухожильная геометрия головок трицепса.;Lateral head of triceps brachii, Long head of triceps brachii, Medial head of triceps brachii
+52;;Двуглавая мышца плеча;бицепс;3D;;Long head of biceps brachii, Short head of biceps brachii
+52;;Плечевая мышца;;3D;;Brachialis muscle
+52;;Круглый пронатор;;3D;;Deep head of pronator teres, Superficial head of pronator teres
+52;;Медиальный надмыщелок плечевой кости;внутренний мыщелок;Ориентир;Медиальный выступ у локтя.;Humerus
+52;;Плечелучевая мышца;;3D;;Brachioradialis muscle
+52;;Локтевой сустав;;Ориентир;"Метка на суставной поверхности у локтя; отдельной сетки сустава нет.";Humerus
+52;;Локтевая мышца;;3D;;Anconeus muscle
+52;;Локтевая кость;;3D;;Ulna
+52;;Лучевой сгибатель запястья;лучевой сгибатель запястья;3D;;Flexor carpi radialis
+52;;Длинная ладонная мышца;;3D;;Palmaris longus muscle
+52;;Локтевой сгибатель запястья;;3D;;Humeral head of flexor carpi ulnaris, Ulnar head of flexor carpi ulnaris
+52;;Локтевой разгибатель запястья;;3D;;Humeral head of extensor carpi ulnaris, Ulnar head of extensor carpi ulnaris
+74;;Средняя ягодичная мышца;;3D;;Gluteus medius muscle
+74;;Большая ягодичная мышца;;3D;;Gluteus maximus muscle
+74;25;Большой вертел бедренной кости;;Условная область;Крупный латеральный выступ проксимального конца. Границы приблизительные.;Femur
+74;;Напрягатель широкой фасции бедра;тензор широкой фасции;3D;;Tensor fasciae latae
+74;;Полусухожильная мышца;;3D;;Semitendinosus muscle
+74;;Двуглавая мышца бедра — длинная головка;длинная головка двуглавой мышцы бедра;3D;;Long head of biceps femoris
+74;;Двуглавая мышца бедра — короткая головка;короткая головка двуглавой мышцы бедра;3D;;Short head of biceps femoris
+74;;Прямая мышца бедра;;3D;;Rectus femoris muscle
+74;;Латеральная широкая мышца бедра;широкая наружная мышца бедра;3D;;Vastus lateralis muscle
+74;23;Надколенник;коленная чашечка;3D;Кость спереди коленного сустава.;Patella
+74;;Подвздошно-большеберцовый тракт;подвздошно-большеберцовая связка;3D;;Iliotibial tract
+74;;Икроножная мышца;;3D;;Lateral head of gastrocnemius, Medial head of gastrocnemius
+74;;Передняя большеберцовая мышца;наружная большеберцовая мышца;3D;;Tibialis anterior muscle
+74;;Камбаловидная мышца;;3D;;Soleus muscle
+74;;Длинная малоберцовая мышца;;3D;;Fibularis longus muscle
+74;;Длинный разгибатель пальцев стопы;;3D;;Extensor digitorum longus
+74;;Ахиллово (пяточное) сухожилие;ахиллово сухожилие;3D;;Calcaneal tendon
+74;;Короткая малоберцовая мышца;;3D;;Fibularis brevis muscle
+74;;Длинный разгибатель большого пальца стопы;;3D;;Extensor hallucis longus
+74;17;Латеральная лодыжка;наружная лодыжка;Ориентир;Дистальный латеральный выступ.;Fibula
+74;;Третья малоберцовая мышца;малоберцовая третичная мышца;3D;;Fibularis tertius muscle
+74;;Короткий разгибатель пальцев стопы;короткая мышца разгибатель пальцев;3D;;Extensor digitorum brevis
+74;;Мышца, отводящая мизинец стопы;мышца отводящая мизинец;3D;;Abductor digiti minimi of foot
+74;;Сухожилие длинного разгибателя пальцев стопы;;3D;;Tendon of extensor digitorum longus
+75;;Портняжная мышца;;3D;;Sartorius muscle
+75;;Напрягатель широкой фасции бедра;тензор широкой фасции;3D;;Tensor fasciae latae
+75;;Прямая мышца бедра;;3D;;Rectus femoris muscle
+75;;Подвздошно-поясничная мышца;;3D;;Iliacus muscle, Psoas major
+75;;Гребенчатая мышца;;3D;;Pectineus muscle
+75;;Длинная приводящая мышца;;3D;;Adductor longus
+75;;Тонкая мышца;;3D;;Gracilis muscle
+75;;Медиальная широкая мышца бедра;широкая внутренняя мышца бедра;3D;;Vastus medialis muscle
+75;23;Надколенник;коленная чашечка;3D;Кость спереди коленного сустава.;Patella
+75;;Капсульный жир колена · схема;капсульный жир, тело Гоффа;Схема;Условная форма и положение. Отдельная учебная схема.;Infrapatellar fat pad (diagram)
+75;;Икроножная мышца;;3D;;Lateral head of gastrocnemius, Medial head of gastrocnemius
+75;;Медиальная поверхность большеберцовой кости;внутренняя поверхность большеберцовой кости;Ориентир;Метка на медиальной поверхности тела кости, без сегментации всей поверхности.;Tibia
+75;;Передняя большеберцовая мышца;наружная большеберцовая мышца;3D;;Tibialis anterior muscle
+75;;Камбаловидная мышца;;3D;;Soleus muscle
+75;;Длинный сгибатель пальцев стопы;;3D;;Flexor digitorum longus
+75;13;Медиальная лодыжка;внутренняя лодыжка;Ориентир;Дистальный медиальный выступ.;Tibia
+75;;Сухожилие передней большеберцовой мышцы;сухожилие наружной большеберцовой мышцы;Сухожильная часть;Выделяется сухожильная геометрия передней большеберцовой мышцы.;Tibialis anterior muscle
+75;;Мышца, отводящая большой палец стопы;мышца отводящая большой палец;3D;;Abductor hallucis
+Таз и нога · дополнение;;Лобковая кость;лобок, лонная кость, os pubis;Отдельная сетка таза;Передняя часть тазовой кости. Найди верхнюю и нижнюю ветви и симфизиальную поверхность.;Hip bone
+Таз и нога · дополнение;;Седалищная кость;os ischii;Отдельная сетка таза;Задненижняя часть тазовой кости. Найди тело, ветвь и седалищный бугор.;Hip bone
+Таз и нога · дополнение;;Подвздошная кость;os ilium;Отдельная сетка таза;Верхняя часть тазовой кости. Найди крыло и подвздошный гребень.;Hip bone
+Таз и нога · дополнение;;Тазовая кость;;3D;;Hip bone
+Таз и нога · дополнение;;Вертлужная впадина;;Условная область;Суставная впадина тазовой кости. Границы приблизительные.;Hip bone
+Таз и нога · дополнение;;Большеберцовая кость;;3D;;Tibia
+Таз и нога · дополнение;;Медиальный мыщелок бедренной кости;;Ориентир;Медиальная дистальная суставная часть.;Femur
+Таз и нога · дополнение;;Латеральный мыщелок бедренной кости;;Ориентир;Латеральная дистальная суставная часть.;Femur
+Таз и нога · дополнение;;Малый вертел бедренной кости;;Ориентир;Медиальный выступ сзади проксимального конца.;Femur
+Таз и нога · дополнение;;Копчик;;3D;;Coccyx
+Таз и нога;1;Крестец;;3D;Кость в задней части таза.;Sacrum
+Таз и нога;2;Крестцово-подвздошный сустав;;Ориентир;"Метка на суставной области подвздошной кости; отдельной геометрии сустава нет.";Hip bone
+Таз и нога;3;Верхняя ветвь лобковой кости;;Условная область;Над запирательным отверстием. Границы приблизительные.;Hip bone
+Таз и нога;4;Симфизиальная поверхность лобковой кости;;Условная область;Медиальная суставная поверхность лобковой кости. Границы приблизительные.;Hip bone
+Таз и нога;5;Нижняя ветвь лобковой кости;;Условная область;Нижнемедиальная часть запирательного отверстия. Границы приблизительные.;Hip bone
+Таз и нога;6;Ветвь седалищной кости;;Условная область;Нижняя часть запирательного отверстия. Границы приблизительные.;Hip bone
+Таз и нога;7;Седалищный бугор;;Условная область;Массивный нижний выступ таза. Границы приблизительные.;Hip bone
+Таз и нога;8;Тело седалищной кости;;Условная область;Задненижняя часть вертлужной впадины. Границы приблизительные.;Hip bone
+Таз и нога;9;Медиальный надмыщелок бедренной кости;;Ориентир;Выступ на медиальной стороне дистального конца.;Femur
+Таз и нога;10;Медиальный мыщелок большеберцовой кости;;Ориентир;Медиальная суставная часть верхнего конца.;Tibia
+Таз и нога;11;Бугристость большеберцовой кости;;Ориентир;Передний выступ ниже коленного сустава.;Tibia
+Таз и нога;12;Тело большеберцовой кости;;Ориентир;Средняя диафизарная часть.;Tibia
+Таз и нога;13;Медиальная лодыжка;;Ориентир;Дистальный медиальный выступ.;Tibia
+Таз и нога;14;Фаланги пальцев стопы;;3D;Кости пальцев стопы.;Distal phalanx of fifth finger of foot, Distal phalanx of first finger of foot, Distal phalanx of fourth finger of foot, Distal phalanx of second finger of foot, Distal phalanx of third finger of foot, Middle phalanx of fifth finger of foot, Middle phalanx of fourth finger of foot, Middle phalanx of second finger of foot, Middle phalanx of third finger of foot, Proximal phalanx of fifth finger of foot, Proximal phalanx of first finger of foot, Proximal phalanx of fourth finger of foot, Proximal phalanx of second finger of foot, Proximal phalanx of third finger of foot
+Таз и нога;15;Кости плюсны;;3D;Пять длинных костей средней части стопы.;Fifth metatarsal bone, First metatarsal bone, Fourth metatarsal bone, Second metatarsal bone, Third metatarsal bone
+Таз и нога;16;Кости предплюсны;;3D;Семь костей, образующих задний и средний отделы стопы.;Calcaneus, Cuboid bone, Intermediate cuneiform bone, Lateral cuneiform bone, Medial cuneiform bone, Navicular bone, Talus
+Таз и нога;17;Латеральная лодыжка;;Ориентир;Дистальный латеральный выступ.;Fibula
+Таз и нога;18;Малоберцовая кость;;3D;Тонкая латеральная кость голени.;Fibula
+Таз и нога;19;Передний край большеберцовой кости;;Ориентир;Передний край диафиза.;Tibia
+Таз и нога;20;Головка малоберцовой кости;;Ориентир;Верхний расширенный конец.;Fibula
+Таз и нога;21;Латеральный мыщелок большеберцовой кости;;Ориентир;Латеральная суставная часть верхнего конца.;Tibia
+Таз и нога;22;Латеральный надмыщелок бедренной кости;;Ориентир;Выступ на латеральной стороне дистального конца.;Femur
+Таз и нога;23;Надколенник;;3D;Кость спереди коленного сустава.;Patella
+Таз и нога;24;Бедренная кость;;3D;Длинная кость бедра.;Femur
+Таз и нога;25;Большой вертел бедренной кости;;Условная область;Крупный латеральный выступ проксимального конца. Границы приблизительные.;Femur
+Таз и нога;26;Шейка бедренной кости;;Условная область;Участок между головкой и вертелами. Границы приблизительные.;Femur
+Таз и нога;27;Головка бедренной кости;;Ориентир;Округлая суставная поверхность.;Femur
+Таз и нога;28;Крыло подвздошной кости;;Условная область;Широкая верхняя часть тазовой кости. Границы приблизительные.;Hip bone
+Таз и нога;29;Подвздошный гребень;;Условная область;Верхний край крыла. Границы приблизительные.;Hip bone
